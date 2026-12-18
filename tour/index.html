@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="description" content="Explore ClientFlow with a fictional agency, an interactive team handoff, and desktop and mobile CRM screenshots."><title>ClientFlow • Agency workspace tour</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fb;color:#121b35;font:16px/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.3em}header,main,footer{max-width:1250px;margin:auto;padding:24px 5%}
+header,nav,footer{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+b{font-size:22px;letter-spacing:-1px}b:before{content:'↗';display:inline-grid;background:#4f46e5;border-radius:10px;color:white;place-items:center;width:36px;height:36px;margin-right:9px}
+small{font-size:12px;text-transform:uppercase;letter-spacing:2px;font-weight:700;color:#4b42c5}
+section{display:grid;grid-template-columns:1fr 1.3fr;gap:36px;align-items:center;padding:48px 0;border-top:1px solid #d9deed}
+h1,h2{line-height:1.06;letter-spacing:-.055em;margin:16px 0}h1{font-size:clamp(42px,5vw,70px)}h2{font-size:clamp(32px,4vw,50px)}
+p{color:#485570;font-size:18px;max-width:38em}img{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 18px 46px #1f30591f;max-height:65vh;object-fit:contain;background:white}
+.hero{padding:50px 36px;background:linear-gradient(140deg,#111934,#252462);color:white;border:none;border-radius:26px;margin:0 0 30px;overflow:hidden}
+.hero p{color:#d5def8}.hero small{color:#87eadc}.hero img{transform:rotate(-2deg)}.go{display:inline-block;padding:12px 21px;background:#8ceadb;color:#112540;text-decoration:none;border-radius:10px;font-weight:700;margin-top:10px}
+.phone{grid-template-columns:1fr 1fr}.phone img{max-height:580px;width:auto;max-width:100%;margin:auto}
+@media(max-width:760px){section,.phone{grid-template-columns:1fr;gap:18px}.hero{padding:30px 20px}nav{font-size:14px}p{font-size:16px}header{padding-bottom:0}}
+button,select{font:inherit;padding:10px 14px;border-radius:9px;border:1px solid #6b7392;background:white;color:#172041;cursor:pointer;max-width:100%}
+button:not(:disabled){background:#3730a3;color:white}button:disabled{cursor:default;opacity:.65}
+:focus-visible{outline:4px solid #ea8500;outline-offset:4px}
+.lab{background:white;border-radius:18px;padding:24px;box-shadow:0 8px 30px #1823540a}
+.lab div{display:flex;flex-wrap:wrap;gap:10px}.lab output{display:block;margin:18px 0;color:#27504d;font-weight:650}
+#build{background:#171d42;color:white;padding:28px;border-radius:18px}#build p{color:#d5def8}#build small{color:#87eadc}
+:focus-visible{outline:3px solid #d97706;outline-offset:4px} .skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:white;padding:.8rem;z-index:2}</style><script defer src="tour.js"></script></head>
+<body id="top"><a class="skip" href="#main">Skip to product tour</a><header><b>ClientFlow</b><nav aria-label="Tour sections"><a href="#try">Try it</a><a href="#team">Delivery</a><a href="#drafts">Copilot</a><a href="#content">Content</a><a href="#seo">SEO</a><a href="#build">Architecture</a><a href="https://github.com/niskarshpandey/clientflow-showcase">Showcase on GitHub ↗</a></nav></header>
+<main id="main" tabindex="-1"><section class="hero"><div><small>Product tour • fictional workspace</small><h1>One workspace for client delivery.</h1>
+<p>Follow a design studio as it staffs a project, prepares a proposal and reviews a campaign.</p><a class="go" href="#try">Explore the workflow ↓</a></div><a href="overview.png"><img src="overview.png" alt="Social campaign workspace showing one locally scheduled post"></a></section>
+<section id="try"><div><small>Try a handoff · local simulation</small><h2>Who owns the next step?</h2>
+<p>Give a teammate a storyboard task. Switch to their view, finish it and check the result as the manager. This example resets on reload. The screenshots below show the actual app.</p>
+<a href="#team">See the real project form ↓</a></div>
+<article class="lab"><small>Spring launch / 01</small><h3>Prepare storyboard</h3>
+<label>View as <select id="role"><option>Manager</option><option>Jay</option><option>Asha</option></select></label>
+<output aria-live="polite" id="state">Enable JavaScript to try the handoff.</output>
+<div><button id="jay">Assign Jay</button><button id="asha">Assign Asha</button><button id="done" hidden>Complete task</button><button id="reset">Start over</button></div></article></section>
+<section id="team" class="team"><div><small>01 / 05</small><h2>Staff the project</h2><p>Select employees while creating a project. Each task has its own assignment list. Revision checks protect changes made by teammates.</p></div><a href="project-team.png"><img loading="lazy" src="project-team.png" alt="Staff the project in ClientFlow"></a></section>
+<section id="drafts" class="drafts"><div><small>02 / 05</small><h2>Start with the project</h2><p>Build an editable proposal from an authorized record. Local templates flag missing terms. A person chooses what to share.</p></div><a href="drafts.png"><img loading="lazy" src="drafts.png" alt="Start with the project in ClientFlow"></a></section>
+<section id="content" class="content"><div><small>03 / 05</small><h2>Prepare a campaign</h2><p>Adapt a brand template for Instagram or Facebook. Preview the post, request approval and schedule it in your time zone. External publishing is offline.</p></div><a href="content-studio.png"><img loading="lazy" src="content-studio.png" alt="Prepare a campaign in ClientFlow"></a></section>
+<section id="seo" class="seo"><div><small>04 / 05</small><h2>Spot page issues</h2><p>Review suggested HTML fixes, compare two saved snapshots of the same URL and print a report. No live crawl or ranking assessment.</p></div><a href="seo.png"><img loading="lazy" src="seo.png" alt="Spot page issues in ClientFlow"></a></section>
+<section id="phone" class="phone"><div><small>05 / 05</small><h2>Review on the move</h2><p>The same findings fit a phone. Open any screenshot for the full-resolution view. All examples use fictional data.</p></div><a href="seo-mobile.png"><img loading="lazy" src="seo-mobile.png" alt="Review on the move in ClientFlow"></a></section>
+<section id="build"><div><small>Inside ClientFlow</small><h2>From browser to database</h2><p>React and TypeScript send requests to an Express API. It checks membership, role and assignment scope before Prisma reads PostgreSQL. Business changes and audit events commit together.</p></div>
+<div><h3>Want a guided demonstration?</h3><p>Use the public contact options on my developer profile to request a five-minute demo. Please share only a workflow and team size. No client data needed.</p><a class="go" href="https://github.com/niskarshpandey">Developer profile ↗</a></div></section>
+</main><footer>React · TypeScript · Express · PostgreSQL<a href="#top">Back to top ↑</a></footer></body></html>
