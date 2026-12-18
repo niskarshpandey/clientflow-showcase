@@ -1,12 +1,14 @@
 # ClientFlow · From first inquiry to client delivery
 
+**[Open the interactive product tour](https://clientflow-v1-tour.pages.dev/)** · Free to explore in your browser. No login required.
+
 ClientFlow is a CRM for small agencies and service teams. It connects the person following up on a lead with the people delivering the work. This public showcase uses a fictional design studio and a small, interactive assignment exercise.
 
 ![Content Studio with an editable caption and Instagram preview](tour/content-studio.png)
 
 ## Try a team handoff
 
-Download [the showcase ZIP](https://github.com/niskarshpandey/clientflow-showcase/archive/refs/heads/main.zip), extract it and open **tour/index.html** in a browser. No installation, signup or customer information is required.
+Open the [handoff exercise](https://clientflow-v1-tour.pages.dev/#try). For an offline copy, download [the showcase ZIP](https://github.com/niskarshpandey/clientflow-showcase/archive/refs/heads/main.zip), extract it and open **tour/index.html** in a browser.
 
 1. As the manager, assign the storyboard to Jay.
 2. Switch to Asha to see what an unassigned teammate sees.
